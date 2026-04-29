@@ -1,0 +1,7 @@
+# Ağır modeller ve çalışma not defterleri
+notebooks_and_models/
+
+# Python sistem dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
